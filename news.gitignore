@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial scraper"
+git branch -M main
+git remote add origin https://github.com/USERNAME/explore-news-beta.git
+git push -u origin main
